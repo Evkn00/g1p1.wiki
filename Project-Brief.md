@@ -1,9 +1,9 @@
 Title: Crime Patterns in South Australia 2013 - 2022 (working title)
 
 Project team:
-Andy Newman
-Clinton Idehen
-Nathan Teakle
+Andy Newman,
+Clinton Idehen,
+Nathan Teakle,
 Tim Cook
 
 Project Description:
