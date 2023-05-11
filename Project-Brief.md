@@ -7,9 +7,14 @@ Nathan Teakle
 Tim Cook
 
 Project Description:
-Uncover crime trends over time per postcode to determine which crimes are on the rise, which areas are increasing in violent crimes
-An analysis of crime trend in various South Australia suburb
-This data could then be used to drive Police recruiting numbers and resource distribution.
+Using the SAPOL Crime Statistics Data from 2013 - 2022 we intend to conduct analysis to discover:
+- Crime trends over time. Are particuar crime types becoming more or less prevalent? 
+- In which postcodes are are residents more likely to experience violent crimes?
+- What are the top 5 suburbs for violent crimes, and what do their statistics look like?
+- What suggestions can we make to reduce crime rates? More police in certain areas? etc
+
+
+
 
 What Data Sets?
 https://data.sa.gov.au/data/dataset/crime-statistics
