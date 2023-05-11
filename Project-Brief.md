@@ -1,10 +1,10 @@
 Title: Crime Patterns in South Australia 2013 - 2022 (working title)
 
 Project team:
-Andy Newman,
-Clinton Idehen,
-Nathan Teakle,
-Tim Cook
+* Andy Newman
+* Clinton Idehen
+* Nathan Teakle
+* Tim Cook
 
 Project Description:
 Using the SAPOL Crime Statistics Data from 2013 - 2022 we intend to conduct analysis to discover:
@@ -12,6 +12,7 @@ Using the SAPOL Crime Statistics Data from 2013 - 2022 we intend to conduct anal
 - In which postcodes are are residents more likely to experience violent crimes?
 - What are the top 5 suburbs for violent crimes, and what do their statistics look like?
 - What suggestions can we make to reduce crime rates? More police in certain areas? etc
+- Can any patterns be found 
 
 
 
