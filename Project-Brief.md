@@ -44,3 +44,13 @@ Rough task breakdown:
 - What crime patterns can be seen over time? - Clinton - Thursday 18th
 - What time of the year do most violent crimes occur? (add columns for Season, month, DoW?, Xmas, Easter, etc) - Thursday 18th
 - Crime map - Tim - Thursday 18th
+
+
+Questions to answer:
+- Question 1: In which suburbs are the most crimes committed? What can we find out about the highest crime area? - Tim
+- Question 2: What time of the year do most violent crimes occur? (add columns for Season, month, DoW?, Xmas, Easter, etc)
+- Question 3: Has crime rates increased since COVID? (regression) (subset 2017 - 2022)
+- Question 4: What patterns can we see in crime rates over the 10 years?
+
+
+- What sort of crimes are most prevalent in SA? (c1, c2, c3)
